@@ -1,0 +1,1 @@
+{"description":"Kleiner Server für den NOVA Assistenten. Der Groq-Key liegt nur hier als geheime Umgebungsvariable.","engines":{"node":">=18"},"main":"server.js","name":"nova-server","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
